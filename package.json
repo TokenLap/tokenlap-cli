@@ -1,0 +1,12 @@
+{
+  "name": "tokenlap",
+  "version": "0.1.0",
+  "description": "Run llama-bench and submit local AI benchmark results to TokenLap.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "tokenlap": "./tokenlap.mjs" },
+  "files": ["tokenlap.mjs", "detect.mjs"],
+  "engines": { "node": ">=22.18.0" },
+  "homepage": "https://tokenlap.ai/download",
+  "repository": { "type": "git", "url": "git+https://github.com/TokenLap/tokenlap-cli.git" }
+}
